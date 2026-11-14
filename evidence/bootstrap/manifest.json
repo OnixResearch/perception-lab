@@ -1,0 +1,124 @@
+{
+  "schema": "perception-lab.bootstrap-evidence.v1",
+  "created_at": "2026-11-14T18:23:13.379360+00:00",
+  "scope": "Public authored bounded pinhole-height observations and evaluator references; fixed nominal range versus median depth, coverage and common-cohort errors. No images, cameras, learned models, measured physical sensor accuracy or uncertainty calibration.",
+  "source_revision": null,
+  "source_revision_status": "Generated before the seed commit; exact implementation and build inputs are bound by source_sha256.",
+  "source_sha256": {
+    "Cargo.toml": "3c7fa649be1a044b196282ce72d28c723965bf89cf04485279e83342475ab4f2",
+    "Cargo.lock": "c059cc58a348631b3df9c2758f0ad7f239186ced54a3d1027ed469f7aad13385",
+    "rust-toolchain.toml": "b323b19900e4b811af0a8facce5ec11249ed135ae5a46ff5c0be90067521e11f",
+    "flake.nix": "7e82b1513c572ec3b5532b3f670a4503114427201ae37cd0d2d4c335f69ed007",
+    "flake.lock": "c545c139b85b410770113109201ea6cba0481d0b931feaeaca485d9cd6515907",
+    ".github/workflows/ci.yml": "58b5d16004e1083494b83cca693ebcb1ea4e16bf936520530179424c0d095bdf",
+    "src/fixture.rs": "34030feb70a2156511a3a610ca422519c293eefa9d5b5e0b09ddc0c04d01d099",
+    "src/lib.rs": "3391d1bd9bcb5f174d9085967be43a59d4c2abd311e16e01a204877607ebc2a4",
+    "src/main.rs": "a4dcef4976c905c1fca64bf14aacf19f43cdddcd4476e225460cf01c728f096f",
+    "tests/cli.rs": "e5cb0d2d07f034245906806ee77a3a298ed074d74cd8f97981cbdb532649ec91",
+    "tests/geometry.rs": "dc9e9d6dd5903673e79f703db5288bfd4c61d9399514174269f102160392e457"
+  },
+  "tool_versions": {
+    "rustc": "rustc 1.85.1 (4eb161250 2025-03-15)",
+    "cargo": "cargo 1.85.1 (d73d2caf9 2024-12-31)"
+  },
+  "tests_passed": 10,
+  "checks": [
+    {
+      "command": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "format.log"
+    },
+    {
+      "command": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit_code": 0,
+      "log": "clippy.log"
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--all-targets"
+      ],
+      "exit_code": 0,
+      "log": "tests.log"
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--doc"
+      ],
+      "exit_code": 0,
+      "log": "doctests.log"
+    },
+    {
+      "command": [
+        "cargo",
+        "run",
+        "--locked",
+        "--",
+        "benchmark",
+        "--out",
+        "/workspace/scratch/678ac8be9b9f/perception-lab-validation-runs/first"
+      ],
+      "exit_code": 0,
+      "log": "benchmark.log"
+    },
+    {
+      "command": [
+        "cargo",
+        "run",
+        "--locked",
+        "--",
+        "benchmark",
+        "--out",
+        "/workspace/scratch/678ac8be9b9f/perception-lab-validation-runs/second"
+      ],
+      "exit_code": 0,
+      "log": "benchmark-repeat.log"
+    }
+  ],
+  "repeatability": {
+    "runs": 2,
+    "identical_artifacts": [
+      "inputs.json",
+      "results.json",
+      "summary.md",
+      "COMPLETE"
+    ]
+  },
+  "artifact_sha256": {
+    "inputs.json": "813396b2a2c1619e45cd119b0ce9090e21a41e01d84ffe4a39f60f8d6b64b721",
+    "results.json": "c67aafcc8dc2d75f32b56b5d4b45005cfa9953388e84cf82c680a76404b9468b",
+    "summary.md": "2b6f9db5f830ff4202e4574efe8624a339b535e337f7e447a41e9703aa0b1943",
+    "COMPLETE": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "log_sha256": {
+    "format.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "clippy.log": "8d9a2708a6fd52ca6d56296cd0ee329749ea3efed7e813acc70b61ddf9fce03b",
+    "tests.log": "47cbcbd74be8fe0e5f05c3b438998b562164c57370d4d541e6dca83c99692f07",
+    "doctests.log": "12355705f1c3e7c0ce5b5547804e2ed3bb5c34a9320d4a06a2727c96ba9a5a28",
+    "benchmark.log": "50b940a55100a00a6bcc176667bd065efdd2d5bd7333359882cbcbe7e3b4f1b1",
+    "benchmark-repeat.log": "96877ffd3a70a1fba472dd104e8f525e7091dbc8822e567fa1e0f2160da9267d"
+  },
+  "nix_local": {
+    "status": "not_executed",
+    "reason": "Nix is not installed locally; remote CI qualification is recorded separately."
+  }
+}

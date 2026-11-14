@@ -1,0 +1,35 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.03s
+     Running unittests src/lib.rs (target/debug/deps/perception_lab-b7bbde55d802ce7f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/perception_lab-c47de1fd6f9a8419)
+
+running 1 test
+test tests::json_escaping_and_missing_measurement_rendering ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs (target/debug/deps/cli-428d41726fbbcfe5)
+
+running 2 tests
+test invalid_arguments_and_missing_parent_do_not_publish ... ok
+test deterministic_artifacts_are_complete_and_never_overwritten ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/geometry.rs (target/debug/deps/geometry-5aa0ae737bfa577b)
+
+running 7 tests
+test invalid_geometry_takes_precedence_over_depth ... ok
+test invalid_or_missing_depth_never_becomes_zero_error_or_fallback ... ok
+test malformed_suite_rejected_and_no_common_cohort_is_explicit ... ok
+test matched_cohort_and_coverage_preserve_hard_scenes ... ok
+test median_resists_one_outlier_without_consulting_reference ... ok
+test projection_rounding_scale_and_boundary_are_explicit ... ok
+test references_change_scores_but_cannot_change_estimates ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
