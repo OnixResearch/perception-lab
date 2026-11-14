@@ -6,7 +6,7 @@
 - [x] Implement complete-population reports and common-cohort comparisons.
 - [x] Implement fresh-directory publication and meaningful contract/CLI tests.
 - [x] Run local formatting, Clippy, tests and the bounded experiment.
-- [ ] Retain repeated-run artifacts and exact validation provenance.
-- [ ] Execute pinned Nix checks/build and record CI evidence.
+- [x] Retain repeated-run artifacts and exact validation provenance.
+- [x] Execute pinned Nix checks/build and record CI evidence.
 
 These seed tasks do not complete the real camera, calibration or model-adapter roadmap.

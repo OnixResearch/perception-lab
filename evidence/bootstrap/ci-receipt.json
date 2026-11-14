@@ -1,0 +1,92 @@
+{
+  "schema": "perception-lab.bootstrap-ci.v1",
+  "observed_at": "2026-11-14T18:28:03.871Z",
+  "source_commit": "a27661ad2e745f79d842c6daaf08e081c4c14d7d",
+  "source_tree": "ded7def3e5b59a9621b79e92c6a9113d41220981",
+  "workflow_run": {
+    "id": 43626592362,
+    "url": "https://github.com/OnixResearch/perception-lab/actions/runs/43626592362",
+    "head_sha": "a27661ad2e745f79d842c6daaf08e081c4c14d7d",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-14T18:26:16Z",
+    "updated_at": "2026-11-14T18:27:10Z"
+  },
+  "configured_runner": "ubuntu-24.04",
+  "jobs": [
+    {
+      "id": 132543690861,
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out exact source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Install Nix",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Check pinned package, tests, formatting and lints",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Build the CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run the authored seed experiment",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Retain benchmark evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Check out exact source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 14125979563,
+      "name": "perception-lab-seed-a27661ad2e745f79d842c6daaf08e081c4c14d7d",
+      "bytes": 3495,
+      "digest": "sha256:4f12adf3874bdbd01e4faf54c01b47c1608764d65a6f025b53a238cc085ef582",
+      "created_at": "2026-11-14T18:27:06Z",
+      "expires_at": "2026-11-28T18:27:05Z",
+      "head_sha": "a27661ad2e745f79d842c6daaf08e081c4c14d7d"
+    }
+  ],
+  "scope": "Observed pinned Nix checks, package build, authored seed execution and evidence upload on the configured Linux CI runner. Other configured platforms and real product/physical integrations remain unqualified."
+}

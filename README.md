@@ -51,3 +51,9 @@ Perception Lab owns observation-to-state comparisons. Data Lab retains corpus li
 - [Seed OpenSpec change](openspec/changes/seed-pinhole-height/proposal.md)
 
 Bootstrap validation logs and source-bound run evidence are retained under `evidence/bootstrap` after verification. Configured Nix outputs include Linux and Darwin; configuration alone does not establish execution on every platform.
+
+## Validation and evidence
+
+All **10 tests** passed, along with formatting and Clippy with warnings denied. Two locally executed seed runs produced byte-identical artifacts with stable implementation/build-input hashes. [Pinned Nix CI](https://github.com/OnixResearch/perception-lab/actions/runs/43626592362) also passed its checks, build and seed execution on the configured Linux runner. Read the [retained evidence](evidence/bootstrap/README.md) for exact scope, source identities and outcomes.
+
+The [lab map](docs/lab-map.md) connects this charter to the other nine labs. The [roadmap](docs/roadmap.md) links the five filed follow-ups and their sequence.
